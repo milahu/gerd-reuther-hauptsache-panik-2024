@@ -44,10 +44,10 @@ Medizinische Maßnahmen beendeten keine einzige Epidemie.
 
 ## scans
 
-### TODO_BOOK_TORRENT_NAME
+### gerd.reuther.hauptsache.panik.2024.600dpi.german.book.scan
 
 ```
-TODO_BOOK_TORRENT_MAGNET_LINK
+magnet:?xt=urn:btih:945199a821190ccf0f5715fa3b25ace903ef0335&dn=gerd.reuther.hauptsache.panik.2024.600dpi.german.book.scan&xl=289456898&tr=udp%3A%2F%2F185.216.179.62%3A25%2Fannounce&tr=udp%3A%2F%2F93.158.213.92%3A1337%2Fannounce&tr=udp%3A%2F%2F107.189.2.131%3A1337%2Fannounce&tr=udp%3A%2F%2F107.189.7.165%3A6969%2Fannounce&tr=udp%3A%2F%2F107.189.4.235%3A1337%2Fannounce&tr=udp%3A%2F%2F2.57.214.218%3A6969%2Fannounce&tr=udp%3A%2F%2F89.234.156.205%3A451%2Fannounce&tr=udp%3A%2F%2Fopentracker.simp.i2p%3A6969%2Fa&tr=udp%3A%2F%2Fopentracker.skank.i2p%3A6969%2Fa
 ```
 
 ## mirrors
