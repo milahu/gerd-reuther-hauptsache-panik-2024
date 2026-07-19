@@ -73,29 +73,37 @@ args += [
     "--image-format", "avif",
     "--text-format", "html",
     # TODO? move these config items to 000-config.py
-    "--doc-title", "",
     "--doc-modified", doc_modified,
-    "--doc-isbn", "0000000000000",
-]
+    "--doc-title", "Hauptsache Panik",
+    "--doc-subtitle", "Ein neuer Blick auf Pandemien in Europa",
+    "--doc-description", """Die nächste Pandemie kommt bestimmt.
+Jetzt mit diesem Buch rechtzeitig Immunität entwickeln.
 
+Wie verheerend waren Seuchen in Europa wirklich?
+War die Angst vor Ansteckung so berechtigt?
+Warum waren die Herrschenden so wenig betroffen und eigentümlich teilnahmslos?
+Dieses Buch stellt die richtigen Fragen.
 
-todo_args = [
-    "--doc-title", "",
-    "--doc-subtitle", "",
-    "--doc-description", "",
-    "--doc-subject", "",
-    "--doc-date", "2025",
-    "--doc-edition", "1",
-    "--doc-extent", "123 pages",
-    "--doc-author", "",
-    "--doc-introducer", "",
-    "--doc-contributor", "",
-    "--doc-translator", "",
-    "--doc-publisher", "",
+Die sorgfältig recherchierten Antworten erschüttern die Seuchenpanik des Abendlandes.
+Lieb gewonnene Seuchenerzählungen lösen sich auf.
+Meist besteht eine Diskrepanz zwischen Fakten und offiziellen Verlautbarungen.
+So manche Epidemie wurde aufgebauscht oder gar erfunden.
+Quarantäne war oft ein brutales Herrschaftsinstrument.
+Medizinische Maßnahmen beendeten keine einzige Epidemie.""",
+    # "--doc-subject", "",
+    "--doc-date", "2024",
+    "--doc-edition", "2",
+    "--doc-extent", "158 pages",
+    "--doc-author", "Gerd Reuther",
+    "--doc-author", "Renate Reuther",
+    # "--doc-introducer", "",
+    # "--doc-contributor", "",
+    # "--doc-translator", "",
+    "--doc-publisher", "Engelsdorfer Verlag, Leipzig",
     "--doc-language", "de",
-    "--doc-isbn", "0000000000000",
-    "--doc-cover-image", "070-deskew/999.jpg",
-    "--canonical-url-base", "https://milahu.github.io/todo/",
+    "--doc-isbn", "9783969407974",
+    "--doc-cover-image", "060-rotate-crop/159.jpg",
+    "--canonical-url-base", "https://milahu.github.io/gerd-reuther-hauptsache-panik-2024/",
 ]
 
 
